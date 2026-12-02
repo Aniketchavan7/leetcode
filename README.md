@@ -55,6 +55,8 @@ When solving technical questions at Google, Meta, Amazon, Microsoft, and top sta
 
 ## 📚 Categorized Roadmap by Algorithm Pattern
 
+See [`PATTERNS.md`](./PATTERNS.md) for the sixteen core patterns these solutions are organised around.
+
 ### 📌 1D Dynamic Programming (5 problems)
 
 | # | Problem | Difficulty | Solution Folder | Time | Space |
