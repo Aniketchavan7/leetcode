@@ -1,3 +1,11 @@
+from typing import Optional
+from heapq import heappop, heappush
+
+class ListNode:
+    def __init__(self, val=0, next=None):
+        self.val = val
+        self.next = next
+
 class Solution:
     def mergeKLists(self, lists: list[Optional[ListNode]]) -> Optional[ListNode]:
         heap = []

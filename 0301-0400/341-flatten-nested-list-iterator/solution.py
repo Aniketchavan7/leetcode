@@ -1,3 +1,25 @@
+class NestedInteger:
+    def __init__(self, value=None):
+        self._value = value
+        self._list = [] if value is None else None
+
+    def isInteger(self):
+        return self._list is None
+
+    def add(self, elem):
+        self._list = self._list or []
+        self._list.append(elem)
+
+    def setInteger(self, value):
+        self._value = value
+        self._list = None
+
+    def getInteger(self):
+        return self._value
+
+    def getList(self):
+        return self._list or []
+
 # """
 # This is the interface that allows for creating nested lists.
 # You should not implement it, or speculate about its implementation

@@ -40,6 +40,28 @@
 #        Return None if this NestedInteger holds a single integer
 #        :rtype list[NestedInteger]
 #        """
+class NestedInteger:
+    def __init__(self, value=None):
+        self._value = value
+        self._list = [] if value is None else None
+
+    def isInteger(self):
+        return self._list is None
+
+    def add(self, elem):
+        self._list = self._list or []
+        self._list.append(elem)
+
+    def setInteger(self, value):
+        self._value = value
+        self._list = None
+
+    def getInteger(self):
+        return self._value
+
+    def getList(self):
+        return self._list or []
+
 class Solution:
     def depthSum(self, nestedList: list[NestedInteger]) -> int:
         def dfs(nestedList, depth):
