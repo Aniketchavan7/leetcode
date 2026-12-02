@@ -1,22 +1,22 @@
-# 🚀 1,000 LeetCode Questions: Intuitive Explanations & Optimal Solutions
+# 🚀 1,001 LeetCode Questions: Intuitive Explanations & Optimal Solutions
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Graduation%20Cap.png" width="45" height="45" alt="Graduation Cap" />
-  <p><strong>A comprehensive repository of 1,000 essential LeetCode interview questions explained from first principles.</strong></p>
+  <p><strong>A comprehensive repository of 1,001 essential LeetCode interview questions explained from first principles.</strong></p>
   <p>Each solution is tailored exactly to <em>how you would explain the problem to an interviewer</em>: the 30-second conversational pitch, core intuition, visual dry-run traces, edge cases, follow-up questions, and clean, production-ready solutions in both <strong>Java</strong> and <strong>Python 3</strong>.</p>
 
   <p>
         <a href="https://github.com/Aniketchavan7/leetcode/stargazers"><img src="https://img.shields.io/github/stars/Aniketchavan7/leetcode?style=for-the-badge&logo=github&color=7aa2f7&labelColor=1a1b26" alt="GitHub Stars" /></a>
-    <img src="https://img.shields.io/badge/Total%20Problems-1000-blue?style=for-the-badge" alt="Total Problems: 1000" />
+    <img src="https://img.shields.io/badge/Total%20Problems-1001-blue?style=for-the-badge" alt="Total Problems: 1001" />
     <img src="https://img.shields.io/badge/Easy-244-brightgreen?style=for-the-badge" alt="Easy" />
-    <img src="https://img.shields.io/badge/Medium-551-orange?style=for-the-badge" alt="Medium" />
+    <img src="https://img.shields.io/badge/Medium-552-orange?style=for-the-badge" alt="Medium" />
     <img src="https://img.shields.io/badge/Hard-205-red?style=for-the-badge" alt="Hard" />
     <img src="https://img.shields.io/badge/Language-Java%20%7C%20Python-blueviolet?style=for-the-badge" alt="Languages" />
     <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License" />
   </p>
 </div>
 
-> ⭐ **If this 1,000-problem LeetCode study guide aids your interview prep, please star the repository!**
+> ⭐ **If this 1,001-problem LeetCode study guide aids your interview prep, please star the repository!**
 
 ---
 
@@ -36,7 +36,7 @@ To ensure fast browsing and prevent GitHub's 1,000-file directory truncation lim
 | **[`0701-0800/`](./0701-0800)** | 100 Problems | Monotonic Stacks, Daily Temperatures, Network Delay |
 | **[`0801-0900/`](./0801-0900)** | 100 Problems | All Nodes Distance K, Gas Station, Hard Graphs |
 | **[`0901-1000/`](./0901-1000)** | 83 Problems | Unique Paths III, Minimum Cost for Tickets, Range queries |
-| **[`1001-above/`](./1001-above)** | 17 Problems | Advanced & modern algorithmic challenges |
+| **[`1001-above/`](./1001-above)** | 18 Problems | Advanced & modern algorithmic challenges |
 
 ---
 
@@ -375,7 +375,7 @@ See [`PATTERNS.md`](./PATTERNS.md) for the sixteen core patterns these solutions
 | 673 | [Number of Longest Increasing Subsequence](https://img.shields.io/badge/Difficulty-Medium-orange) | `Medium` | [0601-0700/673-number-of-longest-increasing-subsequence](./0601-0700/673-number-of-longest-increasing-subsequence) | $\mathcal{O}(N)$ | $\mathcal{O}(N)$ |
 | 683 | [K Empty Slots](https://img.shields.io/badge/Difficulty-Hard-red) | `Hard` | [0601-0700/683-k-empty-slots](./0601-0700/683-k-empty-slots) | $\mathcal{O}(N)$ | $\mathcal{O}(1)$ |
 
-### 📌 Binary Search (4 problems)
+### 📌 Binary Search (5 problems)
 
 | # | Problem | Difficulty | Solution Folder | Time | Space |
 | :---: | :--- | :---: | :---: | :---: | :---: |
@@ -383,6 +383,7 @@ See [`PATTERNS.md`](./PATTERNS.md) for the sixteen core patterns these solutions
 | 153 | [Find Minimum in Rotated Sorted Array](https://img.shields.io/badge/Difficulty-Medium-orange) | `Medium` | [0101-0200/153-find-minimum-in-rotated-sorted-array](./0101-0200/153-find-minimum-in-rotated-sorted-array) | $\mathcal{O}(\log N)$ | $\mathcal{O}(1)$ |
 | 278 | [First Bad Version](https://img.shields.io/badge/Difficulty-Easy-brightgreen) | `Easy` | [0201-0300/278-first-bad-version](./0201-0300/278-first-bad-version) | $\mathcal{O}(\log N)$ | $\mathcal{O}(1)$ |
 | 374 | [Guess Number Higher or Lower](https://img.shields.io/badge/Difficulty-Easy-brightgreen) | `Easy` | [0301-0400/374-guess-number-higher-or-lower](./0301-0400/374-guess-number-higher-or-lower) | $\mathcal{O}(\log N)$ | $\mathcal{O}(1)$ |
+| 1307 | [Ugly Number III](https://img.shields.io/badge/Difficulty-Medium-orange) | `Medium` | [1001-above/1307-ugly-number-iii](./1001-above/1307-ugly-number-iii) | $\mathcal{O}(\log N)$ | $\mathcal{O}(1)$ |
 
 ### 📌 Bit Manipulation (57 problems)
 

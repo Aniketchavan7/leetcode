@@ -1,4 +1,8 @@
-<h2><a href="https://leetcode.com/problems/ugly-number-iii">Ugly Number III</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>An <strong>ugly number</strong> is a positive integer that is divisible by <code>a</code>, <code>b</code>, or <code>c</code>.</p>
+<h2><a href="https://leetcode.com/problems/ugly-number-iii">Ugly Number III</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' />
+
+[![Topic: Binary Search](https://img.shields.io/badge/Topic-Binary%20Search-blue)](https://leetcode.com/problems/ugly-number-iii/)
+
+<hr><p>An <strong>ugly number</strong> is a positive integer that is divisible by <code>a</code>, <code>b</code>, or <code>c</code>.</p>
 
 <p>Given four integers <code>n</code>, <code>a</code>, <code>b</code>, and <code>c</code>, return the <code>n<sup>th</sup></code> <strong>ugly number</strong>.</p>
 
